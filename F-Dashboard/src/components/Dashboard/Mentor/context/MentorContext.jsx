@@ -11,7 +11,7 @@ export const MentorProvider = ({ children }) => {
   }, []);
   const fetchMentor = async () => {
     try {
-      const res = await axios.get("http://127.0.0.1:8000/mentor");
+      const res = await axios.get("https://fullstack-gr7o.onrender.com/mentor");
       const unqiueMentor = calDuplicate(res.data)
       setMentor(unqiueMentor);
       calculateMentor(unqiueMentor)

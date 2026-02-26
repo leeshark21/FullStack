@@ -10,7 +10,7 @@ const SucessContext = ({children}) => {
     successAPI()
   },[])
   const successAPI = async () =>{
-    const resultAPI = await axios.get('http://127.0.0.1:8000/success')
+    const resultAPI = await axios.get('https://fullstack-gr7o.onrender.com/success')
     SetSuccess(resultAPI.data)
   }
   return (

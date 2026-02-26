@@ -7,7 +7,7 @@ const FundingContex = ({children}) => {
     FundingAPI()
   },[])
   const FundingAPI = async () =>{
-    const resultAPI = await axios.get('http://127.0.0.1:8000/funding')
+    const resultAPI = await axios.get('https://fullstack-gr7o.onrender.com/funding')
     SetFundtable(resultAPI.data)
   }
   return (

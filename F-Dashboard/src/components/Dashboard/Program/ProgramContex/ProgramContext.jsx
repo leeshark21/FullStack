@@ -9,7 +9,7 @@ const ProgramContext = ({ children }) => {
     }, [])
     const ProgramApi = async () => {
         try {
-            const result = await axios.get('http://127.0.0.1:8000/program')
+            const result = await axios.get('https://fullstack-gr7o.onrender.com/program')
             SetTable(result.data)
             programCalstats(result.data)
         } catch (error) {
